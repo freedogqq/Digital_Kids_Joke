@@ -1,0 +1,25 @@
+{
+  "name": "한국어 전자녀 나라 모음집",
+  "short_name": "나라 모음집",
+  "description": "한국말을 11개 나라 글자로 옮겨 적어요. 각 나라 목소리로 들어 보세요.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
