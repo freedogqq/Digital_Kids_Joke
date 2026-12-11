@@ -1,0 +1,15 @@
+{
+  "name": "한국어 발음 변환기",
+  "short_name": "발음변환기",
+  "description": "한국어를 소리 나는 대로 11개 언어 글자로 바꿔요. 그 나라 음성으로 읽으면 한국어처럼 들려요.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2443c9",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
